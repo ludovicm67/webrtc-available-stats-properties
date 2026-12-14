@@ -1,1 +1,1 @@
-const devices = {"chromium159081546":{"browser":{"name":"Chromium","version":"159.0.8154.6"}},"firefox1590":{"browser":{"name":"Firefox","version":"159.0"}}};
+const devices = {"chromium1600819519":{"browser":{"name":"Chromium","version":"160.0.8195.19"}},"firefox1620":{"browser":{"name":"Firefox","version":"162.0"}}};
